@@ -31,7 +31,7 @@ jobs:
 
             
     on_pull_request_closed:
-        if : github.event_name == 'pull_request' && github.event.action == 'merged'
+        if : github.event_name == 'pull_request' && github.event.action == 'closed'
         runs-on: ubuntu-latest
         steps:
             - name: "running on pull request closed"

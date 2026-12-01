@@ -11,6 +11,7 @@ on:
             - main
         types: 
             - closed
+            - opened
     workflow_dispatch: 
 
 

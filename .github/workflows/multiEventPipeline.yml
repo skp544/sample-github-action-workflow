@@ -12,12 +12,14 @@ on:
 
 jobs:
     on_push: # job name
+        if : github.event_name == 'push'
         runs-on: ubuntu-latest
         steps:
             - name: "running on main / test push"
               run: echo "running on main / test push"
 
     on_pull_request:
+        if : github.event_name == 'pull_request'
         runs-on: ubuntu-latest
         steps:
             - name: "running on pull request"

@@ -1,9 +1,10 @@
 name: "multi event pipeline"
 
 on:
-    push: # event: whenever a push is made to the repository on the master branch
+    push: # event: whenever a push is made to the repository on the master / test branch
         branches:
             - main
+            - test
 
 jobs:
     on_push: # job name

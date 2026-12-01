@@ -5,7 +5,8 @@ on:
         branches:
             - main
             - test
-
+    schedule:
+        - cron: 0 10 * * 2,4
     pull_request: # event: whenever a pull request is made to the repository
         branches:
             - main
@@ -51,3 +52,10 @@ jobs:
         steps:
             - name: "running on workflow dispatch"
               run: echo "running on workflow dispatch"
+
+    on-schedule:
+        if : github.event_name == 'schedule'
+        runs-on: ubuntu-latest
+        steps:
+            - name: "running on schedule"
+              run: echo "running on schedule"

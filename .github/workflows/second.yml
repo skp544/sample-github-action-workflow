@@ -1,0 +1,13 @@
+name: "Second workflow"
+
+on:
+    push:
+        branches:
+            - "**"
+
+jobs:
+    second_workflow:
+        runs-on: "ubuntu-latest"
+        steps:
+            - name: "Print second commit"
+              run: echo "this is second commit"

@@ -9,6 +9,7 @@ on:
     pull_request: # event: whenever a pull request is made to the repository
         branches:
             - main
+    workflow_dispatch: 
 
 jobs:
     on_push: # job name

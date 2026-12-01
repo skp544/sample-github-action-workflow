@@ -1,0 +1,13 @@
+name: "multi event pipeline"
+
+on:
+    push: # event: whenever a push is made to the repository on the master branch
+        branches:
+            - main
+
+jobs:
+    on_push: # job name
+        runs-on: ubuntu-latest
+        steps:
+            - name: "running on main push"
+              run: echo "running on main push"

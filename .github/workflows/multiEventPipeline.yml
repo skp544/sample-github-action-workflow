@@ -6,9 +6,19 @@ on:
             - main
             - test
 
+    pull_request: # event: whenever a pull request is made to the repository
+        branches:
+            - main
+
 jobs:
     on_push: # job name
         runs-on: ubuntu-latest
         steps:
-            - name: "running on main push"
-              run: echo "running on main push"
+            - name: "running on main / test push"
+              run: echo "running on main / test push"
+
+    on_pull_request:
+        runs-on: ubuntu-latest
+        steps:
+            - name: "running on pull request"
+              run: echo "running on pull request"
